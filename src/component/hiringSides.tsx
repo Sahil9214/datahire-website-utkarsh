@@ -3,7 +3,7 @@ import { HIRING_SIDES_FEATURES } from "@/constants/home/hiring-sides";
 
 export default function HiringSides() {
   const features = HIRING_SIDES_FEATURES;
-
+  // fixing things
   return (
     <section
       id="two-sides"

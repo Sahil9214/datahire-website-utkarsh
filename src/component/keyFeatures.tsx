@@ -2,7 +2,9 @@
 
 import Image from "next/image";
 import React, { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import { TABS, AUTOPLAY_DURATION, INTERVAL_SPEED } from "@/constants/home/key-features";
+import { easeOutExpo, viewportOnce } from "@/lib/motion";
 
 export default function KeyFeatures() {
   const [activeIdx, setActiveIdx] = useState<number>(0);
@@ -35,8 +37,12 @@ export default function KeyFeatures() {
   };
 
   return (
-    <section
+    <motion.section
       id="key-features"
+      initial={{ opacity: 0 }}
+      whileInView={{ opacity: 1 }}
+      viewport={viewportOnce}
+      transition={{ duration: 0.8, ease: easeOutExpo }}
       className="w-full max-w-[1280px] mx-auto  overflow-hidden bg-cover bg-center border border-[#E5E5E5] relative shadow-2xl transition-all duration-300"
       style={{ backgroundImage: 'url("/ai-behind.webp")' }}
     >
@@ -305,6 +311,6 @@ export default function KeyFeatures() {
           </div>
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

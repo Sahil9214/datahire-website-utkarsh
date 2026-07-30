@@ -4,6 +4,8 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { motion, AnimatePresence } from "framer-motion";
+import { easeOutExpo, transition } from "@/lib/motion";
 
 import {NAV_LINKS  } from "@/constants/common/navbar";
 
@@ -25,7 +27,12 @@ export default function Navbar() {
   }, [isMobileMenuOpen]);
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white border-b border-brand-charcoal/10 transition-shadow duration-300 hover:shadow-[0_4px_30px_rgba(0,0,0,0.02)]">
+    <motion.header
+      initial={{ y: -20, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.55, ease: easeOutExpo }}
+      className="sticky top-0 z-50 w-full bg-white border-b border-brand-charcoal/10 transition-shadow duration-300 hover:shadow-[0_4px_30px_rgba(0,0,0,0.02)]"
+    >
       <div className="max-w-[1280px]  mx-auto h-20 flex items-center justify-between px-4 select-none">
         
         {/* Left Section: Logo & Brand */}
@@ -83,9 +90,11 @@ export default function Navbar() {
             </Link>
             <Link
               href="#signup"
-              className="font-geist text-[15px] font-semibold text-brand-charcoal bg-brand-yellow rounded-lg px-5 py-3 h-11 flex items-center justify-center hover:bg-brand-yellow/90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 shadow-sm hover:shadow"
+              className="font-geist text-[15px] font-semibold text-brand-charcoal bg-brand-yellow rounded-lg px-5 py-3 h-11 flex items-center justify-center hover:bg-brand-yellow/90 transition-all duration-200 shadow-sm hover:shadow"
             >
-              Sign Up
+              <motion.span whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }} className="inline-block">
+                Sign Up
+              </motion.span>
             </Link>
           </div>
 
@@ -117,17 +126,22 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Sliding Navigation Drawer */}
-      <div 
-        className={`fixed inset-0 z-40 bg-neutral-900/30 backdrop-blur-sm md:hidden transition-opacity duration-300 ${
-          isMobileMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
-        }`}
+      <AnimatePresence>
+      {isMobileMenuOpen && (
+      <motion.div
+        className="fixed inset-0 z-40 bg-neutral-900/30 backdrop-blur-sm md:hidden"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.25 }}
         onClick={() => setIsMobileMenuOpen(false)}
       >
-        <aside
-          className={`absolute right-0 top-0 bottom-0 w-4/5 max-w-sm bg-white shadow-2xl p-6 flex flex-col justify-between transition-transform duration-300 ease-out ${
-            isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
-          }`}
+        <motion.aside
+          className="absolute right-0 top-0 bottom-0 w-4/5 max-w-sm bg-white shadow-2xl p-6 flex flex-col justify-between"
+          initial={{ x: "100%" }}
+          animate={{ x: 0 }}
+          exit={{ x: "100%" }}
+          transition={transition.smooth}
           onClick={(e) => e.stopPropagation()}
         >
           <div>
@@ -202,8 +216,10 @@ export default function Navbar() {
               Sign Up
             </Link>
           </div>
-        </aside>
-      </div>
-    </header>
+        </motion.aside>
+      </motion.div>
+      )}
+      </AnimatePresence>
+    </motion.header>
   );
 }

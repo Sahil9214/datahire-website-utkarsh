@@ -2,6 +2,7 @@ export const APP_BASE_URL =
   process.env.NEXT_PUBLIC_APP_URL ?? "https://staging.datahire.ai";
 
 export const CONTACT_PAGE_PATH = "/support";
+export const PRICING_PAGE_PATH = "/pricing";
 
 export const NAVBAR_AUTH_PATHS = {
   employer: {
@@ -12,7 +13,7 @@ export const NAVBAR_AUTH_PATHS = {
     login: "/candidate/login",
     register: "/candidate/register",
   },
-  joinNow: "/candidate/register",
+  joinNow: "/",
 } as const;
 
 export type NavbarAudience = "employer" | "candidate";

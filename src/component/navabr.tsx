@@ -5,11 +5,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 
-import {NAV_LINKS  } from "@/constants/common/navbar";
+import { NAV_LINKS } from "@/constants/common/navbar";
+import { NavbarCtaActions } from "@/component/navbar-cta-actions";
+import { getNavbarCtaVisibility } from "@/lib/navbar-cta";
 
 export default function Navbar() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const ctaVisibility = getNavbarCtaVisibility(pathname);
 
 
   // Prevent scroll when mobile menu is open
@@ -74,19 +77,8 @@ export default function Navbar() {
         <div className="flex items-center gap-4 sm:gap-6">
 
           {/* Desktop Actions */}
-          <div className="hidden sm:flex items-center gap-4">
-            <Link
-              href="https://staging.datahire.ai/"
-              className="font-inter text-sm font-medium text-brand-charcoal hover:text-black transition-colors duration-200 px-3 py-2"
-            >
-              Login
-            </Link>
-            <Link
-              href="https://staging.datahire.ai/"
-              className="font-geist text-[15px] font-semibold text-brand-charcoal bg-brand-yellow rounded-lg px-5 py-3 h-11 flex items-center justify-center hover:bg-brand-yellow/90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 shadow-sm hover:shadow"
-            >
-              Sign Up
-            </Link>
+          <div className="hidden sm:flex items-center">
+            <NavbarCtaActions visibility={ctaVisibility} variant="desktop" />
           </div>
 
           {/* Mobile Menu Toggle Button */}
@@ -185,22 +177,13 @@ export default function Navbar() {
             </nav>
           </div>
 
-          {/* Mobile Footer: CTA buttons & standard links */}
-          <div className="border-t border-neutral-100 pt-6 mt-auto flex flex-col gap-3">
-            <Link
-              href="#login"
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="w-full text-center font-inter text-base font-medium text-brand-charcoal border border-neutral-200 rounded-lg py-3 hover:bg-neutral-50 transition-colors"
-            >
-              Login
-            </Link>
-            <Link
-              href="#signup"
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="w-full text-center font-geist text-base font-semibold text-brand-charcoal bg-brand-yellow rounded-lg py-3 hover:bg-brand-yellow/90 transition-all active:scale-[0.99] shadow"
-            >
-              Sign Up
-            </Link>
+          {/* Mobile Footer: CTA buttons */}
+          <div className="border-t border-neutral-100 pt-6 mt-auto">
+            <NavbarCtaActions
+              visibility={ctaVisibility}
+              variant="mobile"
+              onNavigate={() => setIsMobileMenuOpen(false)}
+            />
           </div>
         </aside>
       </div>

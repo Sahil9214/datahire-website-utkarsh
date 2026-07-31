@@ -43,7 +43,7 @@ export default function KeyFeatures() {
       whileInView={{ opacity: 1 }}
       viewport={viewportOnce}
       transition={{ duration: 0.8, ease: easeOutExpo }}
-      className="w-full max-w-[1280px] mx-auto  overflow-hidden bg-cover bg-center border border-[#E5E5E5] relative shadow-2xl transition-all duration-300"
+      className="container overflow-hidden bg-cover bg-center border border-border relative shadow-2xl transition-all duration-300"
       style={{ backgroundImage: 'url("/ai-behind.webp")' }}
     >
       {/* Glassmorphic overlay */}
@@ -58,19 +58,19 @@ export default function KeyFeatures() {
             {/* Badge */}
             <div className="flex items-center gap-2 px-3 py-1.5 border border-white/12 rounded bg-white/5 backdrop-blur-sm select-none">
               <span className="w-2.5 h-2.5 bg-brand-yellow rounded-sm" />
-              <span className="font-geist font-medium text-sm text-[#FAF7F5] tracking-wide">
+              <span className="font-geist font-medium text-sm text-brand-cream tracking-wide">
                 The AI behind every match
               </span>
             </div>
             {/* Heading */}
-            <h2 className="font-geist font-medium text-3xl sm:text-4xl md:text-[44px] md:leading-[53px] tracking-[-0.05em] text-[#FAF7F5]">
+            <h2 className="font-geist font-medium text-3xl sm:text-4xl md:text-[44px] md:leading-[53px] tracking-[-0.05em] text-brand-cream">
               Datahire's key features for your ideal role.
             </h2>
           </div>
 
           {/* Right Block */}
           <div className="max-w-[340px]">
-            <p className="font-geist font-normal text-sm sm:text-base leading-relaxed text-[#FAF7F5]/70 tracking-tight">
+            <p className="font-geist font-normal text-sm sm:text-base leading-relaxed text-brand-cream/70 tracking-tight">
               No manual profile creation. No guesswork. The AI handles matching, gap analysis, and applications — you focus on interviews.
             </p>
           </div>
@@ -89,7 +89,7 @@ export default function KeyFeatures() {
                 {/* Progress bar line */}
                 <div className="w-full h-1 bg-white/10 rounded-full overflow-hidden relative">
                   <div
-                    className="absolute left-0 top-0 bottom-0 bg-[#F2B11C] rounded-full transition-all ease-linear"
+                    className="absolute left-0 top-0 bottom-0 bg-brand-yellow rounded-full transition-all ease-linear"
                     style={{
                       width: isActive ? `${progress}%` : "0%",
                       transitionDuration: isActive && !isPaused ? `${INTERVAL_SPEED}ms` : "150ms",
@@ -99,7 +99,7 @@ export default function KeyFeatures() {
                 {/* Title */}
                 <span
                   className={`font-geist font-medium text-sm md:text-[18px] leading-relaxed transition-all duration-300 ${
-                    isActive ? "text-[#FFFFFF] opacity-100" : "text-[#FFFFFF]/50 group-hover:text-white/80"
+                    isActive ? "text-white opacity-100" : "text-white/50 group-hover:text-white/80"
                   }`}
                 >
                   {tab.label}
@@ -110,15 +110,15 @@ export default function KeyFeatures() {
         </div>
 
         {/* Content & Showcase Area (Component 2) */}
-        <div className="w-full max-w-[1096px] mx-auto h-auto lg:h-[419px] bg-[#FEFBF6] rounded-2xl border border-brand-charcoal/5 p-6 md:p-12 lg:p-[0_64px] flex flex-col lg:flex-row justify-between items-center gap-10 overflow-hidden relative transition-all duration-500">
+        <div className="w-full max-w-[1096px] mx-auto h-auto lg:h-[419px] bg-brand-cream-light rounded-2xl border border-brand-charcoal/5 p-6 md:p-12 lg:p-[0_64px] flex flex-col lg:flex-row justify-between items-center gap-10 overflow-hidden relative transition-all duration-500">
           
           {/* Left Content Side */}
           <div className="flex flex-col justify-between items-start lg:max-w-[400px] w-full lg:h-[291px] z-10 py-6 lg:py-0">
             <div className="flex flex-col items-start gap-4">
-              <h3 className="font-geist font-semibold text-[18px] leading-[25px] text-[#251B18] tracking-[0.3px]">
+              <h3 className="font-geist font-semibold text-[18px] leading-[25px] text-brand-charcoal tracking-[0.3px]">
                 {TABS[activeIdx].title}
               </h3>
-              <p className="font-geist font-normal text-[16px] leading-[26px] tracking-[-0.2px] text-[#251B18]/80">
+              <p className="font-geist font-normal text-[16px] leading-[26px] tracking-[-0.2px] text-brand-charcoal/80">
                 {TABS[activeIdx].description}
               </p>
               
@@ -127,7 +127,7 @@ export default function KeyFeatures() {
                 {TABS[activeIdx].tags.map((tag) => (
                   <span
                     key={tag}
-                    className="px-3 py-1.5 text-xs font-medium font-geist text-[#251B18] border border-[#251B18]/12 rounded"
+                    className="px-3 py-1.5 text-xs font-medium font-geist text-brand-charcoal border border-brand-charcoal/12 rounded"
                   >
                     {tag}
                   </span>
@@ -136,7 +136,7 @@ export default function KeyFeatures() {
             </div>
 
             {/* Action Button */}
-            <button className="mt-4  py-3 bg-[#F2B11C] hover:bg-[#E0A015] active:scale-[0.98] text-[#251B18] font-geist font-medium text-base rounded-lg transition-all duration-300 shadow-md w-full sm:w-[211px] h-[51px] flex justify-center items-center cursor-pointer">
+            <button className="mt-4  py-3 bg-brand-yellow hover:bg-brand-yellow-hover active:scale-[0.98] text-brand-charcoal font-geist font-medium text-base rounded-lg transition-all duration-300 shadow-md w-full sm:w-[211px] h-[51px] flex justify-center items-center cursor-pointer">
               {TABS[activeIdx].buttonText}
             </button>
           </div>
@@ -180,36 +180,36 @@ export default function KeyFeatures() {
                     <div className="w-full max-w-[520px] h-[396px] bg-white rounded-2xl p-4 sm:p-5 flex flex-col gap-4 shadow-[0px_229px_92px_rgba(0,0,0,0.01),0px_129px_77px_rgba(0,0,0,0.05),0px_57px_57px_rgba(0,0,0,0.09),0px_14px_31px_rgba(0,0,0,0.1)] border border-neutral-100 text-left font-plus-jakarta select-none">
                       {/* Header Title */}
                       <div className="flex flex-col gap-1 px-1.5">
-                        <h4 className="text-[#09090B] font-semibold text-base leading-tight">
+                        <h4 className="text-zinc-950 font-semibold text-base leading-tight">
                           Optimize Your Resume
                         </h4>
-                        <p className="text-[#737373] text-sm leading-snug">
+                        <p className="text-neutral-500 text-sm leading-snug">
                           Your resume has been selected and is ready for AI optimization.
                         </p>
                       </div>
 
                       {/* File Card Container */}
-                      <div className="bg-white border border-[#F5F5F5] rounded-xl p-4 flex items-center justify-between gap-4">
+                      <div className="bg-white border border-neutral-100 rounded-xl p-4 flex items-center justify-between gap-4">
                         <div className="flex items-center gap-4">
                           {/* File Icon */}
-                          <div className="w-12 h-14 bg-[#F8FAFC] border border-[#E2E8F0] rounded p-2 flex flex-col justify-between relative flex-shrink-0">
-                            <div className="w-6 h-0.5 bg-[#CBD5E1] rounded-full" />
-                            <div className="w-8 h-0.5 bg-[#E2E8F0] rounded-full" />
-                            <div className="w-7 h-0.5 bg-[#E2E8F0] rounded-full" />
-                            <div className="w-8 h-0.5 bg-[#E2E8F0] rounded-full" />
-                            <div className="w-5 h-0.5 bg-[#E2E8F0] rounded-full" />
+                          <div className="w-12 h-14 bg-slate-50 border border-slate-200 rounded p-2 flex flex-col justify-between relative flex-shrink-0">
+                            <div className="w-6 h-0.5 bg-slate-300 rounded-full" />
+                            <div className="w-8 h-0.5 bg-slate-200 rounded-full" />
+                            <div className="w-7 h-0.5 bg-slate-200 rounded-full" />
+                            <div className="w-8 h-0.5 bg-slate-200 rounded-full" />
+                            <div className="w-5 h-0.5 bg-slate-200 rounded-full" />
                           </div>
 
                           {/* File Details */}
                           <div className="flex flex-col gap-1 min-w-0">
-                            <span className="text-[#09090B] text-[10px] md:text-sm font-medium truncate">
+                            <span className="text-zinc-950 text-[10px] md:text-sm font-medium truncate">
                               Jay_Pawar_Product_Resume.pdf
                             </span>
                             <div className="flex items-center gap-2">
-                              <span className="bg-[#D1FAE5] text-[#16A34A] font-inter font-bold text-[8px] leading-tight px-1.5 py-0.5 rounded">
+                              <span className="bg-green-100 text-green-600 font-inter font-bold text-[8px] leading-tight px-1.5 py-0.5 rounded">
                                 ATS Score:
                               </span>
-                              <span className="text-[#64748B] font-inter text-xs">
+                              <span className="text-slate-500 font-inter text-xs">
                                 Updated 1 week ago
                               </span>
                             </div>
@@ -217,7 +217,7 @@ export default function KeyFeatures() {
                         </div>
 
                         {/* Close button */}
-                        <button className="w-6 h-6 flex items-center justify-center text-[#737373] hover:text-neutral-900 transition-colors flex-shrink-0 cursor-pointer">
+                        <button className="w-6 h-6 flex items-center justify-center text-neutral-500 hover:text-neutral-900 transition-colors flex-shrink-0 cursor-pointer">
                           <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
                           </svg>
@@ -225,10 +225,10 @@ export default function KeyFeatures() {
                       </div>
 
                       {/* Bottom Grey Panel */}
-                      <div className="bg-[#FAFAFA] rounded-2xl p-4 flex flex-row justify-between items-start gap-4 flex-grow">
+                      <div className="bg-neutral-50 rounded-2xl p-4 flex flex-row justify-between items-start gap-4 flex-grow">
                         {/* Checklist */}
                         <div className="flex flex-col gap-2 flex-grow">
-                          <h5 className="text-[#09090B] font-semibold text-sm">
+                          <h5 className="text-zinc-950 font-semibold text-sm">
                             What we’ll improve
                           </h5>
                           <ul className="flex flex-col gap-1.5">
@@ -238,9 +238,9 @@ export default function KeyFeatures() {
                               "AI-written bullet enhancements",
                               "Resume strength analysis",
                             ].map((item, index) => (
-                              <li key={index} className="flex items-center gap-2 text-[#334155] text-[10px] sm:text-xs font-medium">
-                                <span className="w-4 h-4 rounded-full bg-[#F5F5F5] flex items-center justify-center flex-shrink-0">
-                                  <svg className="w-2.5 h-2.5 text-[#16A34A]" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                              <li key={index} className="flex items-center gap-2 text-slate-700 text-[10px] sm:text-xs font-medium">
+                                <span className="w-4 h-4 rounded-full bg-neutral-100 flex items-center justify-center flex-shrink-0">
+                                  <svg className="w-2.5 h-2.5 text-green-600" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                                   </svg>
                                 </span>
@@ -252,23 +252,23 @@ export default function KeyFeatures() {
 
                         {/* Mini Resume Card */}
                         <div className="w-[110px] h-full flex items-center justify-center flex-shrink-0">
-                          <div className="w-[88px] h-[106px] bg-white border border-[#F5F5F5] shadow-[0px_1px_2px_rgba(0,0,0,0.05)] rounded p-2.5 flex flex-col gap-2 relative">
-                            <span className="text-[#737373] font-medium text-[8px] tracking-wide select-none leading-none">
+                          <div className="w-[88px] h-[106px] bg-white border border-neutral-100 shadow-[0px_1px_2px_rgba(0,0,0,0.05)] rounded p-2.5 flex flex-col gap-2 relative">
+                            <span className="text-neutral-500 font-medium text-[8px] tracking-wide select-none leading-none">
                               JAY PAWAR
                             </span>
                             <div className="flex flex-col gap-1.5">
                               {/* Section 1 */}
                               <div className="flex flex-col gap-1">
-                                <div className="w-12 h-0.5 bg-[#E5E5E5] rounded-full" />
-                                <div className="w-14 h-0.5 bg-[#F5F5F5] rounded-full" />
-                                <div className="w-11 h-0.5 bg-[#F5F5F5] rounded-full" />
-                                <div className="w-14 h-0.5 bg-[#F5F5F5] rounded-full" />
+                                <div className="w-12 h-0.5 bg-border rounded-full" />
+                                <div className="w-14 h-0.5 bg-neutral-100 rounded-full" />
+                                <div className="w-11 h-0.5 bg-neutral-100 rounded-full" />
+                                <div className="w-14 h-0.5 bg-neutral-100 rounded-full" />
                               </div>
                               {/* Section 2 */}
                               <div className="flex flex-col gap-1 mt-1">
-                                <div className="w-8 h-0.5 bg-[#E5E5E5] rounded-full" />
-                                <div className="w-14 h-0.5 bg-[#F5F5F5] rounded-full" />
-                                <div className="w-12 h-0.5 bg-[#F5F5F5] rounded-full" />
+                                <div className="w-8 h-0.5 bg-border rounded-full" />
+                                <div className="w-14 h-0.5 bg-neutral-100 rounded-full" />
+                                <div className="w-12 h-0.5 bg-neutral-100 rounded-full" />
                               </div>
                             </div>
                           </div>

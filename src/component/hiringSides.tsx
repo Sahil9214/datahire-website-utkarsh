@@ -12,21 +12,21 @@ export default function HiringSides() {
   return (
     <section
       id="two-sides"
-      className="w-full max-w-[1280px] mx-auto bg-white py-12 md:py-20 lg:pt-[100px] lg:pb-[64px] px-4 md:px-[64px] flex flex-col items-center justify-center gap-10 md:gap-[56px] border border-[#E5E5E5]"
+      className="container bg-white py-12 md:py-20 lg:pt-[100px] lg:pb-[64px] px-4 md:px-[64px] flex flex-col items-center justify-center gap-10 md:gap-[56px] border border-border"
     >
       <ScrollReveal className="w-full max-w-[725px] flex flex-col items-center justify-center gap-6">
         <motion.div
-          className="flex items-center gap-2.5 px-3 py-1.5 border border-[#251B18]/10 rounded bg-white shadow-sm select-none"
+          className="flex items-center gap-2.5 px-3 py-1.5 border border-brand-charcoal/10 rounded bg-white shadow-sm select-none"
           whileHover={{ scale: 1.02 }}
           transition={transition.fast}
         >
           <span className="w-2.5 h-2.5 bg-brand-yellow rounded-sm" />
-          <span className="font-geist font-medium text-sm text-[#251B18] tracking-wide">
+          <span className="font-geist font-medium text-sm text-brand-charcoal tracking-wide">
             Your AI hiring Assistant
           </span>
         </motion.div>
 
-        <h2 className="font-geist flex flex-col font-medium text-3xl sm:text-4xl md:text-[50px] lg:text-[60px] lg:leading-[72px] text-[#251B18] text-center tracking-[-0.05em] leading-tight max-w-[676px]">
+        <h2 className="font-geist flex flex-col font-medium text-3xl sm:text-4xl md:text-[50px] lg:text-[60px] lg:leading-[72px] text-brand-charcoal text-center tracking-[-0.05em] leading-tight max-w-[676px]">
           <span>One platform.</span>
           <span>Two sides of hiring.</span>
         </h2>
@@ -56,17 +56,17 @@ export default function HiringSides() {
                   viewport={{ once: true }}
                   transition={{ delay: 0.2, ...transition.smooth }}
                 >
-                  <span className="w-2.5 h-2.5 bg-[#F2B11C]" />
+                  <span className="w-2.5 h-2.5 bg-brand-yellow" />
                   <span className="font-geist font-medium text-xs text-white uppercase tracking-wider">
                     For job seekers
                   </span>
                 </motion.div>
 
-                <h3 className="font-geist font-medium text-2xl sm:text-3xl lg:text-[32px] leading-snug text-[#FAF7F5] tracking-[-0.05em] max-w-[488px]">
+                <h3 className="font-geist font-medium text-2xl sm:text-3xl lg:text-[32px] leading-snug text-brand-cream tracking-[-0.05em] max-w-[488px]">
                   Land your next role with less effort
                 </h3>
 
-                <p className="font-geist font-normal text-sm sm:text-base leading-relaxed text-[#FAF7F5]/80 max-w-[488px]">
+                <p className="font-geist font-normal text-sm sm:text-base leading-relaxed text-brand-cream/80 max-w-[488px]">
                   Our smart productivity features use AI to automate tasks, prioritize work, and reduce manual effort across your job search.
                 </p>
               </div>
@@ -85,9 +85,9 @@ export default function HiringSides() {
                       className="flex-shrink-0 w-5 h-5 rounded-full bg-brand-yellow/20 flex items-center justify-center"
                       whileHover={{ scale: 1.15 }}
                     >
-                      <TickMark fill="#FAF7F5" />
+                      <TickMark fill="var(--color-brand-cream)" />
                     </motion.div>
-                    <span className="font-geist font-medium text-sm sm:text-base text-[#FAF7F5]">
+                    <span className="font-geist font-medium text-sm sm:text-base text-brand-cream">
                       {feature}
                     </span>
                   </motion.li>
@@ -97,7 +97,7 @@ export default function HiringSides() {
               <motion.div className="mt-4" whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
                 <a
                   href="#signup"
-                  className="inline-flex items-center justify-center px-6 py-3.5 bg-[#FAF7F5] text-[#09090B] font-geist font-semibold text-base rounded-lg hover:bg-white hover:shadow-[0_4px_20px_rgba(250,247,245,0.15)] w-full sm:w-auto"
+                  className="inline-flex items-center justify-center px-6 py-3.5 bg-brand-cream text-zinc-950 font-geist font-semibold text-base rounded-lg hover:bg-white hover:shadow-[0_4px_20px_rgba(250,247,245,0.15)] w-full sm:w-auto"
                 >
                   Start 14 Days Free Trial
                 </a>
@@ -122,17 +122,17 @@ export default function HiringSides() {
             <motion.div className="relative z-10 flex flex-col gap-8 h-full justify-between">
               <div className="flex flex-col items-start gap-4">
                 <div className="flex gap-2 items-center px-3 py-1.5 border border-brand-charcoal/10 rounded bg-white shadow-sm select-none">
-                  <span className="w-2.5 h-2.5 bg-[#F2B11C]" />
+                  <span className="w-2.5 h-2.5 bg-brand-yellow" />
                   <span className="font-geist font-medium text-xs text-brand-charcoal uppercase tracking-wider">
                     For employers
                   </span>
                 </div>
 
-                <h3 className="font-geist font-medium text-2xl sm:text-3xl lg:text-[32px] leading-snug text-[#251B18] tracking-[-0.05em] max-w-[488px]">
+                <h3 className="font-geist font-medium text-2xl sm:text-3xl lg:text-[32px] leading-snug text-brand-charcoal tracking-[-0.05em] max-w-[488px]">
                   Discover quality candidates in mins.
                 </h3>
 
-                <p className="font-geist font-normal text-sm sm:text-base leading-relaxed text-[#251B18]/80 max-w-[488px]">
+                <p className="font-geist font-normal text-sm sm:text-base leading-relaxed text-brand-charcoal/80 max-w-[488px]">
                   Our smart productivity features use AI to automate tasks, prioritize work, and reduce manual effort across your hiring process.
                 </p>
               </div>
@@ -147,8 +147,8 @@ export default function HiringSides() {
                     viewport={{ once: true }}
                     transition={{ delay: 0.15 + idx * 0.06, ...transition.fast }}
                   >
-                    <div className="flex-shrink-0 w-5 h-5 rounded-full bg-[#F2B11C]/20 flex items-center justify-center">
-                      <TickMark fill="#00063D" />
+                    <div className="flex-shrink-0 w-5 h-5 rounded-full bg-brand-yellow/20 flex items-center justify-center">
+                      <TickMark fill="var(--color-accent-navy)" />
                     </div>
                     <span className="font-geist font-medium text-sm sm:text-base text-brand-charcoal">
                       {feature}
@@ -173,7 +173,7 @@ export default function HiringSides() {
   );
 }
 
-export function TickMark({ fill = "#00063D" }: { fill?: string }) {
+export function TickMark({ fill = "var(--color-accent-navy)" }: { fill?: string }) {
   return (
     <svg width="11" height="10" viewBox="0 0 11 10" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M4.7997 9.26962C4.76787 9.26952 4.73638 9.26302 4.70722 9.25022C4.67806 9.23742 4.65185 9.21882 4.63024 9.19542L0.0613053 4.25316C0.0308553 4.22021 0.0106656 4.1791 0.00320556 4.13485C-0.00424444 4.0906 0.00135553 4.04514 0.0193355 4.00403C0.0373255 3.96293 0.0668952 3.92795 0.104445 3.90339C0.141995 3.87883 0.185896 3.86574 0.230766 3.86574H2.43C2.46302 3.86575 2.49565 3.87283 2.5257 3.88653C2.55575 3.90022 2.58251 3.92019 2.60418 3.9451L4.13114 5.70182C4.29616 5.34902 4.61561 4.76172 5.1762 4.046C6.00494 2.98792 7.54644 1.43182 10.1837 0.0270783C10.2347 -6.17038e-05 10.294 -0.00711181 10.3499 0.00733819C10.4058 0.0217782 10.4543 0.0566684 10.4857 0.105108C10.5172 0.153548 10.5293 0.212018 10.5198 0.268968C10.5102 0.325928 10.4796 0.377228 10.4341 0.412738C10.424 0.420608 9.40724 1.22138 8.23694 2.68813C7.15994 4.0379 5.72814 6.24502 5.02364 9.09432C5.01126 9.14432 4.98248 9.18882 4.94188 9.22062C4.90127 9.25242 4.85126 9.26962 4.7997 9.26962Z" fill={fill}/>

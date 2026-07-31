@@ -17,11 +17,11 @@ const ICON_MAP = {
 export default function TechnicalRoles() {
   return (
     <section
-      className="w-full max-w-[1280px] mx-auto bg-white border border-[#E5E5E5] flex flex-col justify-center items-center py-10 md:py-14 px-4 gap-6 select-none"
+      className="container bg-white border border-border flex flex-col justify-center items-center py-10 md:py-14 px-4 gap-6 select-none"
     >
       <div className="flex flex-col items-center gap-5 w-full max-w-[1096px]">
         <ScrollReveal>
-          <h3 className="font-geist font-medium text-base leading-[27px] text-[#33312F] text-center">
+          <h3 className="font-geist font-medium text-base leading-[27px] text-muted text-center">
             Built for high-demand technical roles
           </h3>
         </ScrollReveal>
@@ -41,7 +41,7 @@ export default function TechnicalRoles() {
                     whileHover={{ rotate: [0, -6, 6, 0] }}
                     transition={{ duration: 0.45 }}
                   >
-                    <IconComponent className="w-5 h-5 text-[#F97316]" />
+                    <IconComponent className="w-5 h-5 text-accent-orange" />
                   </motion.div>
                   <span className="font-geist font-medium text-[18px] leading-[23px] text-black whitespace-nowrap">
                     {role.title}

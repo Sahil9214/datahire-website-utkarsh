@@ -22,7 +22,7 @@ export default function JobSeekersPage() {
       <LineBar />
       <Features />
       <LineBar />
-      <PricingPlans />
+      <PricingPlans audience="job-seeker" />
       <LineBar />
       <FAQ items={JOB_SEEKERS_FAQ_ITEMS} />
       <LineBar />

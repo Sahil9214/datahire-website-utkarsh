@@ -3,6 +3,8 @@ import HeroSection from "@/component/hero-section";
 import LineBar from "@/component/lineBar";
 import Features from "@/component/features";
 import { EMPLOYER_PROBLEMS } from "@/constants/employers/problems";
+import FAQ from "@/component/faq";
+import PricingPlans from "@/component/pricingPlans";
 
 export const metadata: Metadata = {
   title: "For Employers - Intelligent Candidate Screening & Matching | DataHire",
@@ -26,6 +28,9 @@ export default function EmployersPage() {
         cards={EMPLOYER_PROBLEMS}
         gridCols={4}
       />
+      <PricingPlans audience="job-poster" />
+
+      <FAQ/>
       
       <LineBar />
     </>

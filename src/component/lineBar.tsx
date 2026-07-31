@@ -7,7 +7,7 @@ import { easeOutExpo, viewportOnce } from "@/lib/motion";
 const LineBar = () => {
   return (
     <motion.div
-      className="w-full max-w-[1280px] mx-auto h-[124px] origin-center"
+      className="container h-[124px] origin-center"
       style={{
         backgroundImage: `url("/line.webp")`,
         backgroundSize: "cover",

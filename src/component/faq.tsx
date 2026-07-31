@@ -18,7 +18,7 @@ export default function FAQ({ items = HOME_FAQ_ITEMS }: FAQProps) {
   };
 
   return (
-    <section id="faq" className="w-full max-w-[1280px] mx-auto bg-white py-12 md:py-20 lg:pt-[100px] lg:pb-16 px-4 md:px-[64px] flex flex-col items-center justify-center gap-10 md:gap-[56px] border border-[#E5E5E5]">
+    <section id="faq" className="container bg-white py-12 md:py-20 lg:pt-[100px] lg:pb-16 px-4 md:px-[64px] flex flex-col items-center justify-center gap-10 md:gap-[56px] border border-border">
       <div className="w-full max-w-[725px] flex flex-col items-center justify-center gap-10 md:gap-[54px]">
         
         <ScrollReveal className="w-full flex flex-col items-center gap-3.5">

@@ -29,7 +29,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-white border-b border-brand-charcoal/10 transition-shadow duration-300 hover:shadow-[0_4px_30px_rgba(0,0,0,0.02)]">
-      <div className="max-w-[1280px]  mx-auto h-20 flex items-center justify-between px-4 select-none">
+      <div className="container h-20 flex items-center justify-between px-4 select-none">
 
         {/* Left Section: Logo & Brand */}
         <div className="flex items-center gap-8">
@@ -41,11 +41,11 @@ export default function Navbar() {
 
             {/* Brand Title */}
             <div className="flex items-center gap-1 font-sans">
-              <span className="font-medium text-[18px] leading-[24px] tracking-tight text-[#000000]">
+              <span className="font-medium text-lg leading-[24px] tracking-tight text-black">
                 DataHire
               </span>
               {/* AI Badge */}
-              <span className="flex items-center justify-center w-5 h-5 bg-black text-[#FFFFFF] text-[12px] font-medium rounded-[6px] tracking-wider transform transition-transform duration-300 group-hover:scale-105">
+              <span className="flex items-center justify-center w-5 h-5 bg-black text-white text-[12px] font-medium rounded-[6px] tracking-wider transform transition-transform duration-300 group-hover:scale-105">
                 AI
               </span>
             </div>

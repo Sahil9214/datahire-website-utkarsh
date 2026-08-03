@@ -3,6 +3,8 @@ export const APP_BASE_URL =
 
 export const CONTACT_PAGE_PATH = "/support";
 export const PRICING_PAGE_PATH = "/pricing";
+export const PRIVACY_POLICY_PATH = "/privacy-policy";
+export const TERMS_PATH = "/terms-and-conditions";
 
 export const NAVBAR_AUTH_PATHS = {
   employer: {

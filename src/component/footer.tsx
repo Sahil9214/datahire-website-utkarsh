@@ -81,10 +81,14 @@ export default function Footer() {
 
             {/* Menu Links */}
             <nav className="flex items-center gap-6 sm:gap-8 flex-wrap justify-center" aria-label="Footer navigation">
-              {["Privacy Policy", "Terms & conditions", "Contact"].map((label) => (
+              {[
+                { label: "Privacy Policy", href: "/privacy-policy" },
+                { label: "Terms & conditions", href: "/terms-and-conditions" },
+                { label: "Contact", href: "/support" },
+              ].map(({ label, href }) => (
                 <Link
                   key={label}
-                  href={`#${label.toLowerCase().replace(/\s+/g, "-")}`}
+                  href={href}
                   className="font-inter text-sm font-normal text-white/70 hover:text-white transition-colors duration-200 relative group py-1"
                 >
                   {label}

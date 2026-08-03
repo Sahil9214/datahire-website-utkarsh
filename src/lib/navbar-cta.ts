@@ -1,6 +1,8 @@
 import {
   CONTACT_PAGE_PATH,
   PRICING_PAGE_PATH,
+  PRIVACY_POLICY_PATH,
+  TERMS_PATH,
   type NavbarCtaVisibility,
 } from "@/constants/common/navbar-cta";
 
@@ -23,7 +25,13 @@ export function getNavbarCtaVisibility(pathname: string): NavbarCtaVisibility {
   const isEmployerAuth = isEmployerAuthPath(pathname);
   const isCandidateAuth = isCandidateAuthPath(pathname);
 
-  if (isHome || isContact || pathname === PRICING_PAGE_PATH) {
+  if (
+    isHome ||
+    isContact ||
+    pathname === PRICING_PAGE_PATH ||
+    pathname === PRIVACY_POLICY_PATH ||
+    pathname === TERMS_PATH
+  ) {
     return { jobPoster: false, jobSeeker: false, joinNow: true };
   }
 
